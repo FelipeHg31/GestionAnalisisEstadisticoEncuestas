@@ -1,0 +1,280 @@
+/* Cabecera */
+.cabecera-link:link,
+.cabecera-link:visited,
+.cabecera-link:active {
+    text-decoration: none;
+    color: grey;
+    font-size: 13px;
+}
+
+.bg-primary {
+    background-color: #E86B1C !important;
+}
+
+.nav-link {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.nav-link:hover {
+    color: #E86B1C;
+    background-color: white;
+}
+#tablaResul{
+    display: none;
+}
+/* Login */
+.login {
+    display: none;
+}
+
+.btn-primary {
+    color: white;
+    background-color: #E86B1C;
+    border-color: #E86B1C;
+}
+
+.btn-primary:hover {
+    color: #fff;
+    background-color: #959292;
+    border-color: #959292;
+}
+
+.btn-primary:focus,
+.btn-primary.focus {
+    color: #fff;
+    background-color: #E86B1C;
+    border-color: #E86B1C;
+    box-shadow: 0 0 0 0.2rem rgba(183, 138, 135, 0.5);
+}
+.btn-primary:disabled {
+    color: #959292; 
+    background-color: #fff; 
+    border-color: #fff; 
+}
+.bi {
+    font-size: 4em;
+}
+.tamanio {
+    font-size: 1em;
+}
+
+.iconosCard{
+    background-color:rgba(239, 179, 107, 0.1) ;
+    color:#E86B1C;
+}
+
+.imagenCard{	
+	margin-top: 0;
+    margin-bottom: 1.5rem;
+    text-align: left;
+    position: relative;
+    background: #fff;
+    box-shadow: 12px 15px 20px 0px rgba(46,61,73,0.15);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+.imagenCard a {
+    border-bottom: none;
+    text-decoration: none;
+    color: #525c65;
+    transition: color 0.3s ease;
+}
+
+.imagenCard:hover {
+    box-shadow: 2px 4px 8px 0px rgba(46,61,73,0.2);
+}
+
+/*************************************************************/
+.botones{
+    margin-left: 500px;
+}
+
+#Flog{
+    width: 300px;
+    height: 200px;
+    margin-left: 40%;
+    margin-top: 50px;
+}
+
+.ingb{
+    margin-left: 15%;
+    width: 75px;
+}
+
+#sesionC{
+    font-size: 22px;
+    margin-top: -6px;
+}
+
+#bsub{
+    width: auto;
+    margin: 25px;
+}
+
+.botones{
+    margin-left: 300px;
+    margin-top: 150px;
+}
+
+#camUs ul
+{
+    border: 1px groove orange;
+}
+
+#camUs li{
+    list-style: none;
+    
+}
+
+#camUs h3{
+    display: inline;
+}
+
+#btnCrearUS{
+    margin-top: -30px;
+    margin-bottom: 10px;
+    margin-left: 90%;
+}
+
+#LisUsua{
+    height: 200px;
+    scroll-behavior: auto;
+}
+
+#btnsC {
+    
+    text-align: center;
+    width: 500px;
+    margin-left: 33%;
+
+}
+
+#btnsC input{
+    font-size: 40px;
+    text-align: center;
+    width: 250px;
+    margin-left: 5%;
+    margin-top: 10px;
+
+}
+
+#btnsC2 input{
+    font-size: 30px;
+    width: auto;
+
+}
+
+#btnsC2{
+    width: 1000px;
+    margin-left: 25%;
+    margin-top: 50px;
+}
+
+.imgr{
+    margin-left: 5%;
+    margin-top: 25px;
+}
+
+.Esta2{
+    text-align: center;
+}
+
+#csv{
+    margin-top: 50px;
+}
+
+.Esta{
+    margin-left: 35%;
+    margin-top: 30px;
+}
+
+#formEst{
+    margin-top: 50px;
+    margin-bottom: 20px;
+    margin-left: 22%;
+}
+
+#formEst input{
+    font-size: 25px;
+}
+
+.estCompTit{
+    margin-left: 35%;
+    margin-top: 50px;
+}
+
+.formEst1{
+    margin-top: 50px;
+    margin-left: 38%;
+    border-radius: 5px;
+    width: 350px;
+    box-shadow: outset black;
+}
+.formEst2{
+    margin-top: 50px;
+    margin-left: 35%;
+    border-radius: 5px;
+    width: 450px;
+    box-shadow: outset black;
+
+}
+.formEst3{
+    margin-top: 50px;
+    margin-left: 30%;
+    border-radius: 5px;
+    width: 600px;
+    box-shadow: outset black;
+}
+
+.infoSel{
+    font-size: 11px;
+    font-weight: bolder;
+    margin-left: 39%;
+}
+
+#medbtn{
+    margin-left: 650px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+#titUS{
+    text-align: center;
+    margin: 20px;
+}
+
+#btngen{
+    margin-top: 25px;
+    margin-bottom: 25px;
+    margin-left: 180px;
+}
+
+.crearUs{
+    margin-top: 20px;
+
+}
+
+.crearUSbtn{
+    margin-top: 20px;
+    width: 150px;
+    margin-left: 55px;
+}
+
+#ficheroSub{
+    margin-left: 24px;
+}
+
+#linkVolver{
+   top: -50px;
+}
+
+#imgInd{
+    margin-left: -50px;
+}
+
+#eleg1{
+    margin-top: 10px;
+    height: 170px;
+}
